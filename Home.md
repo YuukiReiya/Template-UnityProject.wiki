@@ -19,4 +19,4 @@
 
 ## 機能
 
-追加機能の要望は[こちら]()
+追加機能の要望は[こちら](https://github.com/YuukiReiya/Template-UnityProject/wiki/%E8%BF%BD%E5%8A%A0%E6%A9%9F%E8%83%BD%E8%A6%81%E6%9C%9B)
